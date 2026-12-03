@@ -2,8 +2,7 @@
 
 indexing and slicing to analyze patient records.
 
-Dataset
-
+Dataset:
 Patient ID,
 Age,
 Blood Pressure,
